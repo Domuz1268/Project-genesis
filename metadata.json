@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT GENESIS",
+  "description": "Multiplayer biological survival and evolution sandbox — begin as a microscopic organism in a living underwater ecosystem, evolve across Human, Animal, or Plant lineages, and emerge onto a seamless tropical island.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
